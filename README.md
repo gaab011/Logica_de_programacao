@@ -18,5 +18,13 @@ Conteúdo do curso de Lógica de Programação do instituto IJCPM-Riomar Kennedy
 
  ## ROTINA PARA ATUALIZAR O REPOSITORIO
  git add .
- git comit -m "nome da atualização"
- git push 
+ git commit -m "nome da atualização"
+ git push
+ 
+ ## ROTINA PARA ATUALIZAR LOCAL (DOWNLOAD)
+ git pull origin main
+
+ o main é o branch principal do repositório 
+
+ ## USO DE BRANCH
+ git branch 
