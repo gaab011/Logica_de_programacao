@@ -28,3 +28,15 @@ Conteúdo do curso de Lógica de Programação do instituto IJCPM-Riomar Kennedy
 
  ## USO DE BRANCH
  git branch 
+ <!-- listar as branch (ramos da arvore principal) -->
+
+ git switch -c nomebranch
+ <!-- criar uma nova branch -->
+
+ git switch nomedabranch
+ <!-- para mudar o nome da branch -->
+
+ git push -u origin nomedabranch
+ <!-- sempre na primeira vez, depois só use o git push -->
+
+ 
