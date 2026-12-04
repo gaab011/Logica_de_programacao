@@ -1,0 +1,10 @@
+#DESAFIO 6 - CONTROLE DE VENDAS
+print("="*30)
+print("RELATÓRIO DE VENDAS")
+print("="*30)
+print("\n")
+print("Total de mousses:", 4 * 50)
+print("\n")
+print("Total de teclados:", 2 * 80)
+print("\n")
+print("Total geral:", 4 * 50 + 2 * 80)

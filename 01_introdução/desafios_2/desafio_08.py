@@ -1,0 +1,10 @@
+#DESAFIO 8 - CONTROLE FINANCEIRO PESSOAL
+print("="*30)
+print("-CONTROLE FINANCEIRO-")
+print("="*30)
+print("\n")
+print("Saldo inicial: R$ 500,00")
+print("Depósito: R$ 200,00")
+print("Saque: R$ 150,00")
+print("\n")
+print("Saldo final:", 500 + 200 - 150)
