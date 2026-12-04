@@ -1,0 +1,15 @@
+#DESAFIO 3 - REGISTRO DE PEDIDO
+print("="*30)
+print("PROCESSAMENTO DE PEDIDO")
+print("="*30)
+print("\n")
+print("1- Receber pedido")
+print("2- Conferir produto no estoque")
+print("3- Se estiver disponível, adicionar ao carrinho.")
+print("\n4- Se não, exibir a mensagem: Este produto não está disponível.\n")
+print("5- Conferir dados finais")
+print("6- Confirmar a compra")
+print("7- Finalizar a compra")
+print("8- Emitir recibo.")
+print("="*30)
+

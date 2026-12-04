@@ -1,0 +1,10 @@
+#DESAFIO 1 - CRACHA
+print("="*30)
+print("CRACHA DO ESTUDANTE")
+print("="*30)
+print("\nNome do estudante: Mariana Falcão")
+print("\nCurso: Engenharia da Computação")
+print("\nTurma: 07")
+print("\nTurno: Tarde")
+print("\n")
+print("="*30)
