@@ -7,8 +7,9 @@ quantidade = 3
 
 exibir = cabecalho + produto 
 valortotal = valor * quantidade 
+# o (*) é o operador de multiplicação 
 
-print(exibir)
+print(exibir) #o comando print (exibir) irá mostrar os dados contidos nele
 print(f"valor:R$ {valor:.2f}")
 print(f"quantidade: {quantidade}")
 print(f"valor total:R$ {valortotal:.2f}")

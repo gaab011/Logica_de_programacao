@@ -3,9 +3,9 @@
 nome = "Gabriele Sousa" #string
 idade = 24 #inteiro (int)
 naturalidade = "Fortaleza"
-estado = "Ceará"
+estado = "Ceará" #string
 linha = "#"*40
-salario = 1621.90 #float
+salario = format(1621.90,"2f") #float
 status = True #booleano
  #retorna se o valor da variavel é verdadeira ou falsa
 
@@ -21,4 +21,5 @@ print(f"salario: {type(salario)}")
 print(f"status: {status}: {type(status)}") 
 print(linha)
 
-#type é a tipagem dos dados 
+#type é a tipagem dos dados
+ 
