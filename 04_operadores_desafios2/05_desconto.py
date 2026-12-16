@@ -1,6 +1,6 @@
 # SISTEMAS DE DESCONTOS
 # Essa atividade tem como objetivo desenvolver condições
-# utilizando faixs de valores.
+# utilizando faixas de valores.
 total = float(input("Valor da compra: "))
 
 if total < 0:
