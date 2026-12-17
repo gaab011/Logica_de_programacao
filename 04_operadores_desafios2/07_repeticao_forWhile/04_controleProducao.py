@@ -1,4 +1,4 @@
-# CONTROLE D EPRODUÇÃO
+# CONTROLE DE PRODUÇÃO
 # Essa atividade tem como objetivo utilizar acumuladores
 # e calcular médias.
 total = 0
